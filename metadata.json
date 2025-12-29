@@ -1,0 +1,6 @@
+
+{
+  "name": "Royal Taste - Luxury 3D Experience",
+  "description": "A high-end restaurant web application for Royal Taste featuring 3D food visualizations, black and gold royal aesthetics, and cinematic animations for Pizza, Shawarma, and Crepes.",
+  "requestFramePermissions": ["geolocation"]
+}
